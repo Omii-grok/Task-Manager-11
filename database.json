@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "_id": "f6a15d8d-c1bc-456f-9849-33f6dda3ba9e",
+      "name": "omprasad",
+      "email": "omprasaddeshmukh541@gmail.com",
+      "password": "$2a$10$thNyevKgnYy0Nd.BCdEi2eUAntxVKoWCNvBUnq/BHbTfylIO6iC/.",
+      "createdAt": "2026-01-13T12:51:08.229Z"
+    }
+  ],
+  "tasks": [
+    {
+      "_id": "3f19eeab-b415-4c47-a695-5b6228e50afa",
+      "user": "f6a15d8d-c1bc-456f-9849-33f6dda3ba9e",
+      "title": "to complete assignment",
+      "description": "intershala",
+      "status": "pending",
+      "createdAt": "2026-01-13T12:53:37.930Z"
+    }
+  ]
+}
